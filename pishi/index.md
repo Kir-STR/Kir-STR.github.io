@@ -88,9 +88,11 @@ description: "Установить скилл pishi в claude.ai, ChatGPT, Claud
 
    Появится строка `✔ Successfully installed plugin: pishi@pishi (scope: user)`. Входить в аккаунт Anthropic не нужно.
 4. В Obsidian начните в Claudian новый разговор.
-5. Наберите `/pishi`. Появятся две команды: `/pishi:pishi` — сам скилл, `/pishi:redakt` — разбор заметки.
+5. Наберите `/pishi`. Появятся три команды: `/pishi:pishi` — сам скилл, `/pishi:redakt` — разбор заметки, `/pishi:feedback` — сообщить разработчикам о проблеме.
 
    ![](img/07-claudian-menu.png){: width="650"}
+
+   На скриншоте прошлая версия: команды `/pishi:feedback` ещё нет, а описания команд другие.
 
 В Claude Code в терминале шаги 1–3 заменяют две команды в чате: `/plugin marketplace add Kir-STR/pishi` и `/plugin install pishi@pishi`.
 
