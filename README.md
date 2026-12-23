@@ -34,3 +34,5 @@ git add -A && git commit -m "<что изменилось>" && git push
 | --- | --- |
 | `claudian-mimo` | `my/1.Projects/social-capital/guides/claudian-mimo/Инструкция MiMo.md` |
 | `pishi` | `my/1.Projects/social-capital/guides/pishi/Инструкция pishi.md` |
+| `logic` | `my/1.Projects/social-capital/guides/logic/Инструкция logic.md` |
+| `cross-model-review` | `my/1.Projects/social-capital/guides/cross-model-review/Инструкция cross-model-review.md` |
