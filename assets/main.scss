@@ -33,3 +33,9 @@ summary {
   border: 1px solid #e1e4e8;
   border-radius: 6px;
 }
+
+// Rouge marks valid characters such as "@" in commands as errors: do not paint them red.
+.highlight .err {
+  color: inherit;
+  background: none;
+}
