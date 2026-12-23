@@ -8,7 +8,7 @@
 //   <slug>    — output folder in the site: <slug>/index.md and <slug>/img/*
 //
 // What it converts:
-//   ![[path/img.png|650]]      -> ![](img/img.png){: width="650"}  (image copied to <slug>/img/)
+//   ![[path/img.png|alt|650]]  -> ![alt](img/img.png){: width="650"}  (image copied to <slug>/img/; alt and width are optional)
 //   > [!type] Title ...         -> blockquote with an emoji and bold title
 //   > [!type]- Title ...        -> <details><summary>Title</summary> ... </details>
 //   [[#Heading]]                -> [Heading](#slug), <a id="slug"></a> is put before the heading
@@ -65,12 +65,12 @@ const findImage = (p) => {
   return hits[0];
 };
 const copied = [];
-src = src.replace(/!\[\[([^\]|]+\.(?:png|jpe?g|gif|webp|svg))(?:\|(\d+))?\]\]/gi, (_, p, w) => {
+src = src.replace(/!\[\[([^\]|]+\.(?:png|jpe?g|gif|webp|svg))(?:\|(?!\d+\]\])([^\]|]+))?(?:\|(\d+))?\]\]/gi, (_, p, alt, w) => {
   const from = findImage(p);
   mkdirSync(imgDir, { recursive: true });
   copyFileSync(from, join(imgDir, basename(p)));
   copied.push(basename(p));
-  return `![](img/${basename(p)})` + (w ? `{: width="${w}"}` : '');
+  return `![${alt || ''}](img/${basename(p)})` + (w ? `{: width="${w}"}` : '');
 });
 if (/!\[\[/.test(src)) fail('unsupported embed left: ' + src.match(/!\[\[[^\]]*\]\]/)[0]);
 if (/\[\[/.test(src)) fail('wikilink left: ' + src.match(/\[\[[^\]]*\]\]/)[0]);

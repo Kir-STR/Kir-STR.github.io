@@ -49,7 +49,7 @@ description: "Установить навык logic в Claudian, Claude Code, Co
    Появится строка `Successfully installed plugin: logic@logic (scope: user)`.
 4. В Obsidian начните в Claudian новый разговор и наберите `/logic`. В меню появится команда `/logic:logic`.
 
-   ![](img/logic-02-claudian-menu.png){: width="650"}
+   ![Меню команд в Claudian: после ввода /logic появилась команда /logic:logic](img/logic-02-claudian-menu.png){: width="650"}
 
 В Claude Code в терминале шаги 1–3 заменяют две команды в чате: `/plugin marketplace add Kir-STR/logic` и `/plugin install logic@logic`.
 
@@ -92,7 +92,7 @@ description: "Установить навык logic в Claudian, Claude Code, Co
 1. Проверьте, что включено **Settings** → **Capabilities** → **Code execution and file creation**. Обычно эта настройка включена.
 2. Откройте [claude.ai/customize/skills](https://claude.ai/customize/skills). Нажмите **+ Add** → **Upload skill** и выберите `logic.zip`.
 
-   ![](img/logic-01-claude-upload.jpg){: width="500"}
+   ![Страница Customize в claude.ai: открыто меню Add с пунктом Upload skill](img/logic-01-claude-upload.jpg){: width="500"}
 
 3. Откройте вкладку **Yours**. Навык `logic` должен появиться в разделе **Created by you**.
 
@@ -121,7 +121,7 @@ description: "Установить навык logic в Claudian, Claude Code, Co
 
 Для примера мы взяли заметку с планом кофейни. В ней три вывода, и все три не следуют из сказанного. Проверка заняла меньше 30 секунд.
 
-![](img/logic-03-note-check.png){: width="650"}
+![Заметка «План кофейни» и ответ Claudian с тремя находками: рост приписан доставке, вывод о большинстве сделан по трём гостям из пяти, выбор сведён к двум вариантам](img/logic-03-note-check.png){: width="650"}
 
 Каждая находка состоит из трёх строк:
 
@@ -152,7 +152,7 @@ description: "Установить навык logic в Claudian, Claude Code, Co
 
 Попросите в том же разговоре: «Проверь логику своего ответа». Для примера мы спросили: «Вчера сайт не открывался, я перезагрузил роутер, и он заработал. Из-за чего он не открывался?» Ассистент ответил, что вероятнее всего был сбой в роутере. Затем мы попросили проверить этот ответ:
 
-![](img/logic-04-own-answer.png){: width="500"}
+![Проверка собственного ответа в Claudian: две находки с предложениями и новыми редакциями, в конце вопрос «Применить все или выбранные?»](img/logic-04-own-answer.png){: width="500"}
 
 К находкам добавились две строки: **Предлагаю** — что сделать с выводом, и **Новая редакция** — как он будет звучать. Пока ничего не изменено. Выберите, что применить:
 
@@ -202,7 +202,7 @@ description: "Установить навык logic в Claudian, Claude Code, Co
 
    Вместо правки придёт вопрос, а файл останется прежним:
 
-   ![](img/logic-05-auto.png){: width="500"}
+   ![Автопроверка в Claudian: вместо правки файла ассистент спрашивает, на чём держится вывод обо всех гостях](img/logic-05-auto.png){: width="500"}
 
 Ответьте на вопрос или напишите, что запрос нужно выполнить как есть. Если в запросе нет слабых выводов, ассистент работает как обычно и о проверке не сообщает.
 
